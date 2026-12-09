@@ -1,0 +1,301 @@
+﻿id_chamado,dia_semana,canal,categoria,prioridade,tempo_resolucao_min,sla_cumprido
+CH-1001,Segunda,E-mail,Rede,Alta,77.0,Não
+CH-1002,Terça,Chat,Dúvida,Alta,23.0,Sim
+CH-1003,Sexta,Portal,Acesso/Senha,Baixa,170.0,Sim
+CH-1004,Segunda,Chat,Hardware,Alta,165.0,Não
+CH-1005,Terça,Chat,Acesso/Senha,Baixa,55.0,Sim
+CH-1006,Sexta,Portal,Sistema ERP,Alta,171.0,Não
+CH-1007,Sexta,Chat,Sistema ERP,Alta,177.0,Não
+CH-1008,Segunda,E-mail,Sistema ERP,Baixa,443.0,Não
+CH-1009,Quarta,Portal,Acesso/Senha,Média,32.0,Sim
+CH-1010,Terça,E-mail,Hardware,Baixa,241.0,Sim
+CH-1011,Terça,Portal,Sistema ERP,Baixa,379.0,Não
+CH-1012,Quarta,E-mail,Hardware,Média,142.0,Sim
+CH-1013,Segunda,Portal,Rede,Alta,95.0,Não
+CH-1014,Quinta,E-mail,Acesso/Senha,Baixa,104.0,Sim
+CH-1015,Sexta,Telefone,acesso/senha,Média,65.0,Sim
+CH-1016,Sexta,Chat,Hardware,Baixa,130.0,Sim
+CH-1017,Terça,Portal,Hardware,Alta,43.0,Sim
+CH-1018,Quinta,Portal,Hardware,Baixa,365.0,Não
+CH-1019,Quarta,Portal,Dúvida,Média,166.0,Sim
+CH-1020,Quarta,Chat,Rede,Média,262.0,Não
+CH-1021,Sexta,Portal,Dúvida,Alta,175.0,Não
+CH-1022,Sexta,Telefone,Dúvida,Alta,110.0,Não
+CH-1023,Quarta,E-mail,Rede,Baixa,117.0,Sim
+CH-1024,Segunda,Portal,Sistema ERP,Alta,153.0,Não
+CH-1025,Sexta,Telefone,Dúvida,Alta,136.0,Não
+CH-1026,Quarta,Telefone,Dúvida,Média,132.0,Sim
+CH-1027,Segunda,E-mail,Hardware,Baixa,291.0,Sim
+CH-1028,Sexta,Portal,Acesso/Senha,Alta,40.0,Sim
+CH-1029,Segunda,Telefone,Acesso/Senha,Baixa,168.0,Sim
+CH-1030,Terça,Portal,acesso/senha,Alta,39.0,Sim
+CH-1031,Sexta,Chat,Sistema ERP,Baixa,518.0,Não
+CH-1032,Segunda,Chat,Hardware,Alta,119.0,Não
+CH-1033,Segunda,Chat,Hardware,Média,269.0,Não
+CH-1034,Terça,Chat,Rede,Alta,101.0,Não
+CH-1035,Quarta,Chat,Acesso/Senha,Baixa,61.0,Sim
+CH-1036,Sexta,Portal,Hardware,Alta,128.0,Não
+CH-1037,Quinta,Telefone,Rede,Alta,57.0,Sim
+CH-1038,Quinta,Portal,Acesso/Senha,Média,89.0,Sim
+CH-1039,Quarta,E-mail,Sistema ERP,Média,318.0,Não
+CH-1040,Sexta,Portal,Acesso/Senha,Alta,,Sim
+CH-1041,Terça,Telefone,Hardware,Baixa,101.0,Sim
+CH-1042,Sexta,Portal,Rede,Baixa,121.0,Sim
+CH-1043,Sexta,Portal,Acesso/Senha,Baixa,109.0,Sim
+CH-1044,Quarta,E-mail,Dúvida,Baixa,402.0,Não
+CH-1045,Quarta,Chat,acesso/senha,Média,73.0,Sim
+CH-1046,Sexta,Chat,Rede,Alta,174.0,Não
+CH-1047,Terça,E-mail,Acesso/Senha,Baixa,38.0,Sim
+CH-1048,Segunda,Telefone,Sistema ERP,Média,266.0,Não
+CH-1049,Segunda,Portal,Dúvida,Média,165.0,Sim
+CH-1050,Quarta,E-mail,Dúvida,Alta,87.0,Não
+CH-1051,Segunda,E-mail,Acesso/Senha,Baixa,75.0,Sim
+CH-1052,Quarta,Chat,Rede,Baixa,61.0,Sim
+CH-1053,Quinta,E-mail,Acesso/Senha,Baixa,136.0,Sim
+CH-1054,Segunda,Portal,Dúvida,Alta,34.0,Sim
+CH-1055,Quarta,Telefone,Sistema ERP,Baixa,135.0,Sim
+CH-1056,Sexta,Telefone,Rede,Média,82.0,Sim
+CH-1057,Terça,Telefone,Hardware,Baixa,469.0,Não
+CH-1058,Terça,Telefone,Hardware,Alta,100.0,Não
+CH-1059,Terça,Portal,Sistema ERP,Alta,155.0,Não
+CH-1060,Terça,E-mail,hardware,Média,144.0,Sim
+CH-1061,Sexta,E-mail,Hardware,Média,172.0,Sim
+CH-1062,Terça,E-mail,Hardware,Baixa,193.0,Sim
+CH-1063,Quarta,Portal,Dúvida,Média,252.0,Não
+CH-1064,Segunda,Portal,Hardware,Baixa,190.0,Sim
+CH-1065,Quarta,Telefone,Hardware,Alta,108.0,Não
+CH-1066,Quinta,Portal,Dúvida,Média,289.0,Não
+CH-1067,Quinta,E-mail,Sistema ERP,Média,163.0,Sim
+CH-1068,Quarta,E-mail,Acesso/Senha,Baixa,86.0,Sim
+CH-1069,Terça,E-mail,Acesso/Senha,Média,102.0,Sim
+CH-1070,Sexta,Telefone,Dúvida,Média,175.0,Sim
+CH-1071,Terça,Telefone,Sistema ERP,Alta,134.0,Não
+CH-1072,Quinta,Telefone,Rede,Alta,136.0,Não
+CH-1073,Terça,Chat,Dúvida,Alta,141.0,Não
+CH-1074,Sexta,Chat,Rede,Alta,71.0,Não
+CH-1075,Quinta,Telefone,hardware,Alta,46.0,Sim
+CH-1076,Sexta,E-mail,Dúvida,Baixa,278.0,Sim
+CH-1077,Terça,Chat,Hardware,Alta,130.0,Não
+CH-1078,Segunda,Chat,Sistema ERP,Baixa,271.0,Sim
+CH-1079,Terça,E-mail,Sistema ERP,Alta,125.0,Não
+CH-1080,Quinta,Chat,Acesso/Senha,Alta,,Sim
+CH-1081,Quinta,Chat,Hardware,Média,61.0,Sim
+CH-1082,Segunda,Portal,Hardware,Baixa,304.0,Sim
+CH-1083,Quarta,Chat,Sistema ERP,Média,185.0,Não
+CH-1084,Quinta,Portal,Hardware,Média,202.0,Não
+CH-1085,Sexta,Telefone,Acesso/Senha,Média,17.0,Sim
+CH-1086,Quinta,Portal,Dúvida,Baixa,129.0,Sim
+CH-1087,Quinta,E-mail,Acesso/Senha,Alta,44.0,Sim
+CH-1088,Quinta,Chat,Sistema ERP,Média,270.0,Não
+CH-1089,Segunda,Portal,Rede,Baixa,392.0,Não
+CH-1090,Terça,Telefone,rede,Alta,66.0,Não
+CH-1091,Quarta,Chat,Acesso/Senha,Alta,17.0,Sim
+CH-1092,Segunda,Portal,Sistema ERP,Alta,145.0,Não
+CH-1093,Terça,Chat,Sistema ERP,Baixa,188.0,Sim
+CH-1094,Sexta,E-mail,Rede,Baixa,467.0,Não
+CH-1095,Quarta,Chat,Rede,Média,65.0,Sim
+CH-1096,Quinta,Chat,Rede,Média,251.0,Não
+CH-1097,Sexta,Telefone,Acesso/Senha,Média,67.0,Sim
+CH-1098,Terça,Chat,Hardware,Média,167.0,Sim
+CH-1099,Sexta,Chat,Rede,Média,267.0,Não
+CH-1100,Quinta,Portal,Hardware,Média,196.0,Não
+CH-1101,Quarta,E-mail,Acesso/Senha,Média,69.0,Sim
+CH-1102,Quinta,Telefone,Dúvida,Alta,36.0,Sim
+CH-1103,Segunda,Telefone,Hardware,Baixa,289.0,Sim
+CH-1104,Sexta,Telefone,Rede,Média,154.0,Sim
+CH-1105,Quarta,E-mail,sistema erp,Média,272.0,Não
+CH-1106,Sexta,Telefone,Sistema ERP,Média,158.0,Sim
+CH-1107,Sexta,Telefone,Acesso/Senha,Alta,55.0,Sim
+CH-1108,Terça,E-mail,Dúvida,Baixa,211.0,Sim
+CH-1109,Segunda,E-mail,Sistema ERP,Alta,38.0,Sim
+CH-1110,Segunda,Telefone,Dúvida,Média,281.0,Não
+CH-1111,Terça,Chat,Dúvida,Média,255.0,Não
+CH-1112,Quinta,Chat,Rede,Média,63.0,Sim
+CH-1113,Sexta,Portal,Rede,Baixa,475.0,Não
+CH-1114,Sexta,Telefone,Sistema ERP,Alta,88.0,Não
+CH-1115,Sexta,Chat,Hardware,Média,249.0,Não
+CH-1116,Segunda,Portal,Dúvida,Alta,68.0,Não
+CH-1117,Segunda,Telefone,Acesso/Senha,Alta,62.0,Não
+CH-1118,Quarta,Chat,Hardware,Média,46.0,Sim
+CH-1119,Terça,Chat,Sistema ERP,Baixa,285.0,Sim
+CH-1120,Terça,Telefone,hardware,Alta,,Não
+CH-1121,Segunda,Telefone,Rede,Alta,93.0,Não
+CH-1122,Sexta,E-mail,Hardware,Baixa,316.0,Sim
+CH-1123,Quarta,Portal,Hardware,Média,50.0,Sim
+CH-1124,Sexta,Portal,Dúvida,Média,147.0,Sim
+CH-1125,Terça,E-mail,Dúvida,Alta,162.0,Não
+CH-1126,Quinta,Chat,Hardware,Baixa,359.0,Sim
+CH-1127,Quarta,Chat,Hardware,Alta,104.0,Não
+CH-1128,Quinta,E-mail,Rede,Alta,120.0,Não
+CH-1129,Quarta,Chat,Dúvida,Alta,37.0,Sim
+CH-1130,Segunda,Portal,Rede,Média,266.0,Não
+CH-1131,Quinta,E-mail,Acesso/Senha,Baixa,152.0,Sim
+CH-1132,Quinta,E-mail,Rede,Alta,155.0,Não
+CH-1133,Terça,Portal,Hardware,Alta,176.0,Não
+CH-1134,Segunda,Portal,Sistema ERP,Baixa,150.0,Sim
+CH-1135,Quarta,Telefone,hardware,Alta,142.0,Não
+CH-1136,Terça,Chat,Hardware,Média,263.0,Não
+CH-1137,Quinta,Telefone,Hardware,Alta,32.0,Sim
+CH-1138,Sexta,E-mail,Sistema ERP,Baixa,484.0,Não
+CH-1139,Quinta,Chat,Dúvida,Baixa,335.0,Sim
+CH-1140,Sexta,Chat,Sistema ERP,Média,239.0,Não
+CH-1141,Quinta,Chat,Hardware,Alta,26.0,Sim
+CH-1142,Sexta,Telefone,Hardware,Média,48.0,Sim
+CH-1143,Quinta,Portal,Dúvida,Média,81.0,Sim
+CH-1144,Quinta,Telefone,Rede,Baixa,98.0,Sim
+CH-1145,Quinta,Chat,Sistema ERP,Média,281.0,Não
+CH-1146,Terça,Chat,Sistema ERP,Baixa,399.0,Não
+CH-1147,Quinta,Portal,Sistema ERP,Alta,153.0,Não
+CH-1148,Segunda,E-mail,Acesso/Senha,Baixa,90.0,Sim
+CH-1149,Quinta,E-mail,Sistema ERP,Média,186.0,Não
+CH-1150,Sexta,Telefone,dúvida,Baixa,100.0,Sim
+CH-1151,Quinta,Telefone,Hardware,Baixa,178.0,Sim
+CH-1152,Terça,E-mail,Sistema ERP,Média,352.0,Não
+CH-1153,Quinta,E-mail,Rede,Média,183.0,Não
+CH-1154,Terça,E-mail,Sistema ERP,Média,254.0,Não
+CH-1155,Quarta,E-mail,Hardware,Baixa,418.0,Não
+CH-1156,Segunda,Chat,Rede,Baixa,349.0,Sim
+CH-1157,Quarta,Chat,Dúvida,Baixa,370.0,Não
+CH-1158,Terça,Telefone,Acesso/Senha,Baixa,162.0,Sim
+CH-1159,Sexta,Portal,Rede,Baixa,77.0,Sim
+CH-1160,Terça,Telefone,Sistema ERP,Baixa,,Sim
+CH-1161,Terça,E-mail,Acesso/Senha,Alta,60.0,Sim
+CH-1162,Terça,E-mail,Sistema ERP,Média,112.0,Sim
+CH-1163,Quinta,Chat,Acesso/Senha,Baixa,42.0,Sim
+CH-1164,Quarta,Portal,Rede,Média,218.0,Não
+CH-1165,Segunda,E-mail,dúvida,Média,149.0,Sim
+CH-1166,Segunda,E-mail,Dúvida,Baixa,391.0,Não
+CH-1167,Segunda,E-mail,Hardware,Baixa,131.0,Sim
+CH-1168,Sexta,Chat,Rede,Média,79.0,Sim
+CH-1169,Terça,Chat,Acesso/Senha,Média,97.0,Sim
+CH-1170,Segunda,Portal,Hardware,Baixa,203.0,Sim
+CH-1171,Quarta,Chat,Sistema ERP,Alta,155.0,Não
+CH-1172,Terça,E-mail,Dúvida,Baixa,201.0,Sim
+CH-1173,Quarta,Portal,Rede,Média,40.0,Sim
+CH-1174,Terça,Telefone,Acesso/Senha,Alta,12.0,Sim
+CH-1175,Terça,Telefone,Acesso/Senha,Média,12.0,Sim
+CH-1176,Segunda,E-mail,Acesso/Senha,Baixa,159.0,Sim
+CH-1177,Terça,E-mail,Acesso/Senha,Alta,30.0,Sim
+CH-1178,Quinta,Telefone,Sistema ERP,Alta,145.0,Não
+CH-1179,Sexta,Portal,Hardware,Média,287.0,Não
+CH-1180,Quinta,E-mail,rede,Baixa,91.0,Sim
+CH-1181,Segunda,Portal,Hardware,Média,257.0,Não
+CH-1182,Sexta,Telefone,Sistema ERP,Baixa,289.0,Sim
+CH-1183,Segunda,E-mail,Sistema ERP,Média,358.0,Não
+CH-1184,Quinta,Telefone,Rede,Baixa,176.0,Sim
+CH-1185,Quarta,Chat,Sistema ERP,Média,147.0,Sim
+CH-1186,Segunda,Telefone,Sistema ERP,Média,89.0,Sim
+CH-1187,Sexta,E-mail,Hardware,Alta,48.0,Sim
+CH-1188,Quinta,Portal,Dúvida,Média,211.0,Não
+CH-1189,Sexta,E-mail,Rede,Média,83.0,Sim
+CH-1190,Sexta,Chat,Acesso/Senha,Alta,28.0,Sim
+CH-1191,Sexta,E-mail,Sistema ERP,Alta,230.0,Não
+CH-1192,Terça,Portal,Dúvida,Baixa,74.0,Sim
+CH-1193,Terça,E-mail,Sistema ERP,Baixa,101.0,Sim
+CH-1194,Segunda,Chat,Dúvida,Baixa,439.0,Não
+CH-1195,Quarta,Telefone,rede,Baixa,292.0,Sim
+CH-1196,Terça,E-mail,Acesso/Senha,Média,29.0,Sim
+CH-1197,Quinta,Portal,Acesso/Senha,Baixa,114.0,Sim
+CH-1198,Sexta,Chat,Hardware,Baixa,170.0,Sim
+CH-1199,Sexta,Chat,Rede,Média,175.0,Sim
+CH-1200,Sexta,E-mail,Hardware,Baixa,,Sim
+CH-1201,Terça,Telefone,Rede,Alta,92.0,Não
+CH-1202,Terça,E-mail,Sistema ERP,Média,103.0,Sim
+CH-1203,Quinta,Telefone,Acesso/Senha,Média,84.0,Sim
+CH-1204,Sexta,Portal,Rede,Média,69.0,Sim
+CH-1205,Segunda,Chat,Hardware,Baixa,208.0,Sim
+CH-1206,Quarta,E-mail,Hardware,Alta,58.0,Sim
+CH-1207,Quinta,Portal,Rede,Média,253.0,Não
+CH-1208,Quarta,Chat,Dúvida,Alta,94.0,Não
+CH-1209,Quarta,Portal,Acesso/Senha,Alta,60.0,Sim
+CH-1210,Terça,Telefone,sistema erp,Baixa,181.0,Sim
+CH-1211,Quinta,Telefone,Acesso/Senha,Baixa,182.0,Sim
+CH-1212,Quarta,Chat,Hardware,Baixa,381.0,Não
+CH-1213,Quarta,Portal,Acesso/Senha,Média,102.0,Sim
+CH-1214,Quinta,Portal,Sistema ERP,Baixa,151.0,Sim
+CH-1215,Segunda,Portal,Hardware,Alta,109.0,Não
+CH-1216,Sexta,Chat,Dúvida,Baixa,290.0,Sim
+CH-1217,Quinta,Chat,Acesso/Senha,Média,42.0,Sim
+CH-1218,Terça,Portal,Rede,Média,118.0,Sim
+CH-1219,Quinta,Telefone,Hardware,Média,220.0,Não
+CH-1220,Quarta,Portal,Hardware,Média,201.0,Não
+CH-1221,Sexta,Chat,Rede,Baixa,430.0,Não
+CH-1222,Quarta,Portal,Acesso/Senha,Média,40.0,Sim
+CH-1223,Quarta,Portal,Hardware,Alta,94.0,Não
+CH-1224,Quarta,Portal,Acesso/Senha,Baixa,128.0,Sim
+CH-1225,Quinta,E-mail,rede,Média,139.0,Sim
+CH-1226,Segunda,Telefone,Acesso/Senha,Alta,21.0,Sim
+CH-1227,Quinta,Portal,Dúvida,Baixa,365.0,Não
+CH-1228,Quinta,Telefone,Acesso/Senha,Alta,69.0,Não
+CH-1229,Quarta,E-mail,Rede,Média,257.0,Não
+CH-1230,Quarta,Telefone,Hardware,Alta,94.0,Não
+CH-1231,Sexta,Chat,Dúvida,Média,225.0,Não
+CH-1232,Segunda,Telefone,Hardware,Alta,169.0,Não
+CH-1233,Segunda,Portal,Hardware,Média,93.0,Sim
+CH-1234,Segunda,Chat,Acesso/Senha,Média,42.0,Sim
+CH-1235,Quinta,E-mail,Acesso/Senha,Média,96.0,Sim
+CH-1236,Terça,Telefone,Dúvida,Média,71.0,Sim
+CH-1237,Segunda,Portal,Rede,Média,104.0,Sim
+CH-1238,Segunda,Telefone,Sistema ERP,Média,274.0,Não
+CH-1239,Segunda,Telefone,Rede,Média,300.0,Não
+CH-1240,Sexta,E-mail,sistema erp,Alta,,Não
+CH-1241,Sexta,Portal,Hardware,Alta,142.0,Não
+CH-1242,Sexta,Telefone,Dúvida,Alta,89.0,Não
+CH-1243,Segunda,Chat,Sistema ERP,Alta,123.0,Não
+CH-1244,Quinta,Portal,Dúvida,Baixa,82.0,Sim
+CH-1245,Segunda,Portal,Sistema ERP,Média,109.0,Sim
+CH-1246,Sexta,E-mail,Dúvida,Baixa,240.0,Sim
+CH-1247,Terça,Telefone,Sistema ERP,Baixa,421.0,Não
+CH-1248,Segunda,Chat,Rede,Baixa,163.0,Sim
+CH-1249,Sexta,E-mail,Acesso/Senha,Alta,37.0,Sim
+CH-1250,Quarta,Portal,Hardware,Média,127.0,Sim
+CH-1251,Quarta,E-mail,Rede,Baixa,469.0,Não
+CH-1252,Quinta,Chat,Hardware,Média,203.0,Não
+CH-1253,Quinta,E-mail,Hardware,Média,247.0,Não
+CH-1254,Quarta,E-mail,Dúvida,Alta,97.0,Não
+CH-1255,Quarta,Chat,sistema erp,Média,319.0,Não
+CH-1256,Segunda,E-mail,Hardware,Alta,172.0,Não
+CH-1257,Terça,Chat,Rede,Baixa,470.0,Não
+CH-1258,Terça,Chat,Rede,Alta,23.0,Sim
+CH-1259,Quinta,Chat,Sistema ERP,Média,80.0,Sim
+CH-1260,Quinta,Chat,Sistema ERP,Média,161.0,Sim
+CH-1261,Quinta,E-mail,Sistema ERP,Baixa,111.0,Sim
+CH-1262,Quinta,Portal,Dúvida,Média,163.0,Sim
+CH-1263,Terça,E-mail,Acesso/Senha,Baixa,48.0,Sim
+CH-1264,Quarta,Telefone,Rede,Média,74.0,Sim
+CH-1265,Terça,Portal,Sistema ERP,Baixa,248.0,Sim
+CH-1266,Terça,Telefone,Sistema ERP,Baixa,497.0,Não
+CH-1267,Sexta,E-mail,Hardware,Alta,156.0,Não
+CH-1268,Quinta,Portal,Acesso/Senha,Baixa,105.0,Sim
+CH-1269,Quarta,Chat,Dúvida,Média,67.0,Sim
+CH-1270,Sexta,Chat,rede,Média,206.0,Não
+CH-1271,Segunda,Telefone,Dúvida,Alta,125.0,Não
+CH-1272,Terça,E-mail,Dúvida,Alta,57.0,Sim
+CH-1273,Quarta,E-mail,Sistema ERP,Baixa,245.0,Sim
+CH-1274,Terça,E-mail,Acesso/Senha,Baixa,126.0,Sim
+CH-1275,Segunda,Telefone,Dúvida,Baixa,348.0,Sim
+CH-1276,Terça,Portal,Rede,Alta,179.0,Não
+CH-1277,Quarta,Portal,Dúvida,Média,178.0,Sim
+CH-1278,Segunda,Chat,Hardware,Alta,91.0,Não
+CH-1279,Quarta,Chat,Acesso/Senha,Média,106.0,Sim
+CH-1280,Terça,E-mail,Dúvida,Alta,,Não
+CH-1281,Quarta,Portal,Sistema ERP,Baixa,328.0,Sim
+CH-1282,Quinta,Telefone,Hardware,Alta,39.0,Sim
+CH-1283,Quarta,Telefone,Dúvida,Média,197.0,Não
+CH-1284,Quarta,Chat,Acesso/Senha,Alta,58.0,Sim
+CH-1285,Terça,Portal,hardware,Alta,115.0,Não
+CH-1286,Quinta,E-mail,Acesso/Senha,Baixa,81.0,Sim
+CH-1287,Quinta,Chat,Dúvida,Baixa,115.0,Sim
+CH-1288,Quinta,E-mail,Acesso/Senha,Média,86.0,Sim
+CH-1289,Quinta,Telefone,Rede,Baixa,97.0,Sim
+CH-1290,Segunda,E-mail,Dúvida,Média,90.0,Sim
+CH-1291,Terça,E-mail,Hardware,Média,217.0,Não
+CH-1292,Segunda,Chat,Acesso/Senha,Baixa,33.0,Sim
+CH-1293,Terça,E-mail,Acesso/Senha,Baixa,117.0,Sim
+CH-1294,Quinta,Telefone,Dúvida,Baixa,143.0,Sim
+CH-1295,Sexta,E-mail,Dúvida,Baixa,319.0,Sim
+CH-1296,Quarta,E-mail,Dúvida,Média,38.0,Sim
+CH-1297,Quinta,E-mail,Rede,Média,43.0,Sim
+CH-1298,Sexta,Telefone,Sistema ERP,Baixa,229.0,Sim
+CH-1299,Segunda,Telefone,Hardware,Alta,23.0,Sim
+CH-1300,Terça,Chat,hardware,Média,241.0,Não
